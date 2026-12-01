@@ -1,0 +1,12 @@
+{
+  "name": "cryptedgehub · CEH-IA",
+  "short_name": "cryptedgehub",
+  "start_url": "/",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0A1F24",
+  "background_color": "#F4F6F7",
+  "display": "browser"
+}
